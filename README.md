@@ -1,0 +1,2 @@
+# dashik
+eto testoviy repo 
